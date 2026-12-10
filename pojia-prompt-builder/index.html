@@ -171,15 +171,16 @@ attribution and notice requirements, as stated in the page footer.
       border-radius: 13px;
       background: linear-gradient(145deg, #fff, #f9fafb);
       overflow: hidden;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, .16);
+      box-shadow: none;
       transition: border-color .16s, background .16s, transform .16s, box-shadow .16s;
     }
     .module:hover { transform: translateY(-1px); border-color: #cfd6e4; box-shadow: 0 8px 18px rgba(16, 24, 40, .09); }
     .module.active {
       border-color: rgba(53, 120, 229, .58);
       background: linear-gradient(145deg, rgba(53, 120, 229, .08), #fff);
-      box-shadow: 0 6px 18px rgba(53, 120, 229, .10);
+      box-shadow: none;
     }
+    .module.active:hover { box-shadow: 0 8px 18px rgba(53, 120, 229, .12); }
     .module > summary {
       display: grid;
       grid-template-columns: auto 1fr auto;
